@@ -1,0 +1,31 @@
+# Local settings, caches and development environments
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local runs and common import formats
+checks/*.png
+checks/*.json
+meeting-lab-*.json
+results/
+private/
+imports/
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.wav
+*.mp3
+*.m4a
+*.vtt
+*.srt
+*.loop
+*.zip

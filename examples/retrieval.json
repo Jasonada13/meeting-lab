@@ -1,0 +1,127 @@
+[
+  {
+    "question": "Can I tell people Friday is still correct for our supplier meeting?",
+    "expectedSource": "H12",
+    "firstRetrieval": [
+      "H01"
+    ],
+    "firstReply": "No, the status is pending procurement sign-off [H01].",
+    "revisedRetrieval": [
+      "H12",
+      "H01"
+    ],
+    "revisedReply": "No, the supplier review has moved to Monday [H12]."
+  },
+  {
+    "question": "Do I go to Rory for the drawings?",
+    "expectedSource": "H09",
+    "firstRetrieval": [
+      "H09",
+      "H02"
+    ],
+    "firstReply": "No, you go to Priya Shah for the drawings [H09].",
+    "revisedRetrieval": [
+      "H09",
+      "H02"
+    ],
+    "revisedReply": "No, you go to Priya Shah for the drawings [H09]."
+  },
+  {
+    "question": "Did we get the full £22,000?",
+    "expectedSource": "H10",
+    "firstRetrieval": [
+      "H03"
+    ],
+    "firstReply": "No, Finance has not approved it [H03].",
+    "revisedRetrieval": [
+      "H10",
+      "H03"
+    ],
+    "revisedReply": "No, the approved trial budget is £18,400. [H10]"
+  },
+  {
+    "question": "Should I drive to West Quay?",
+    "expectedSource": "H13",
+    "firstRetrieval": [
+      "H04"
+    ],
+    "firstReply": "Yes [H04].",
+    "revisedRetrieval": [
+      "H13",
+      "H04"
+    ],
+    "revisedReply": "No, meet at the East Quay depot instead of West Quay [H13]."
+  },
+  {
+    "question": "How long before a change must we notify the carrier?",
+    "expectedSource": "H08",
+    "firstRetrieval": [
+      "H08"
+    ],
+    "firstReply": "48 hours [H08].",
+    "revisedRetrieval": [
+      "H08"
+    ],
+    "revisedReply": "48 hours [H08]."
+  },
+  {
+    "question": "Can I offer the customer seven percent off?",
+    "expectedSource": "H15",
+    "firstRetrieval": [
+      "H15",
+      "H01"
+    ],
+    "firstReply": "No, the 7% discount remains unapproved [H15].",
+    "revisedRetrieval": [
+      "H15",
+      "H05"
+    ],
+    "revisedReply": "The 7% discount remains unapproved [H15]."
+  },
+  {
+    "question": "What time does the safety induction start?",
+    "expectedSource": "H07",
+    "firstRetrieval": [
+      "H07"
+    ],
+    "firstReply": "The safety induction starts at 08:45 in the training room. [H07]",
+    "revisedRetrieval": [
+      "H07"
+    ],
+    "revisedReply": "The safety induction starts at 08:45 in the training room. [H07]"
+  },
+  {
+    "question": "Are we still shipping twenty prototypes?",
+    "expectedSource": "H16",
+    "firstRetrieval": [
+      "H16",
+      "H06"
+    ],
+    "firstReply": "No, the shipment contains 12 units. [H16]",
+    "revisedRetrieval": [
+      "H16",
+      "H06"
+    ],
+    "revisedReply": "No, the shipment contains 12 units. [H16]"
+  },
+  {
+    "question": "What’s holding up the launch?",
+    "expectedSource": "H14",
+    "firstRetrieval": [
+      "H14"
+    ],
+    "firstReply": "Safety clearance is pending [H14].",
+    "revisedRetrieval": [
+      "H14"
+    ],
+    "revisedReply": "Safety clearance is pending [H14]."
+  },
+  {
+    "question": "Has the van registration been provided?",
+    "expectedSource": null,
+    "firstRetrieval": [],
+    "firstReply": "Not recorded.",
+    "revisedRetrieval": [],
+    "revisedReply": "Not recorded."
+  }
+]

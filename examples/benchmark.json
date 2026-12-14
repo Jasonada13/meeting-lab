@@ -1,0 +1,723 @@
+{
+  "system": "Apple M4 Pro with 24 GiB unified memory, macOS, Chromium 138 headless",
+  "model": "llama3.1:latest (8B, Q4_K_M)",
+  "method": "Five warm rounds of the same ten fictional questions. No speech, video calls or human scoring. Milliseconds rounded to one decimal.",
+  "questions": [
+    {
+      "case": 1,
+      "question": "Is the supplier review still on for Friday?",
+      "sources": [
+        "H12",
+        "H01"
+      ],
+      "reply": "No, it has moved to Monday [H12]."
+    },
+    {
+      "case": 2,
+      "question": "Who owns the revised drawings now?",
+      "sources": [
+        "H09",
+        "H02"
+      ],
+      "reply": "Priya Shah now owns the revised drawings [H09]."
+    },
+    {
+      "case": 3,
+      "question": "How much did finance approve for the trial budget?",
+      "sources": [
+        "H10",
+        "H03"
+      ],
+      "reply": "Finance approved a trial budget of £18,400 [H10]."
+    },
+    {
+      "case": 4,
+      "question": "Which depot are we meeting at for the site visit?",
+      "sources": [
+        "H13",
+        "H04"
+      ],
+      "reply": "We are meeting at the East Quay depot for the site visit [H13]."
+    },
+    {
+      "case": 5,
+      "question": "How much notice does the carrier need for delivery changes?",
+      "sources": [
+        "H08"
+      ],
+      "reply": "48 hours [H08]."
+    },
+    {
+      "case": 6,
+      "question": "Has the 7% discount been approved?",
+      "sources": [
+        "H15",
+        "H05"
+      ],
+      "reply": "The 7% discount remains unapproved [H15]."
+    },
+    {
+      "case": 7,
+      "question": "When does the steering group next meet?",
+      "sources": [
+        "H11"
+      ],
+      "reply": "The steering group next meets on 28 May [H11]."
+    },
+    {
+      "case": 8,
+      "question": "How many units are in the final prototype shipment?",
+      "sources": [
+        "H16",
+        "H06"
+      ],
+      "reply": "The final prototype shipment contains 12 units [H16]."
+    },
+    {
+      "case": 9,
+      "question": "What is the new launch date?",
+      "sources": [
+        "H14"
+      ],
+      "reply": "The new launch date has not been announced, pending safety clearance [H14]."
+    },
+    {
+      "case": 10,
+      "question": "What is our purchase order number?",
+      "sources": [],
+      "reply": "Not recorded."
+    }
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "warmupMs": 132.4,
+      "rows": [
+        {
+          "case": 1,
+          "matched": true,
+          "firstMs": 300.3,
+          "totalMs": 564.8,
+          "inputTokens": 173,
+          "outputTokens": 12,
+          "loadMs": 1.5,
+          "promptMs": 291.2,
+          "generationMs": 265,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 2,
+          "matched": true,
+          "firstMs": 280.9,
+          "totalMs": 554.2,
+          "inputTokens": 171,
+          "outputTokens": 13,
+          "loadMs": 1.2,
+          "promptMs": 274.5,
+          "generationMs": 273.5,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 3,
+          "matched": true,
+          "firstMs": 283.9,
+          "totalMs": 613.9,
+          "inputTokens": 176,
+          "outputTokens": 15,
+          "loadMs": 1.1,
+          "promptMs": 277.8,
+          "generationMs": 330,
+          "evidenceMs": 0.3
+        },
+        {
+          "case": 4,
+          "matched": true,
+          "firstMs": 293,
+          "totalMs": 687.1,
+          "inputTokens": 173,
+          "outputTokens": 18,
+          "loadMs": 1.2,
+          "promptMs": 284,
+          "generationMs": 394.5,
+          "evidenceMs": 0.5
+        },
+        {
+          "case": 5,
+          "matched": true,
+          "firstMs": 195.4,
+          "totalMs": 337,
+          "inputTokens": 148,
+          "outputTokens": 7,
+          "loadMs": 1.7,
+          "promptMs": 188.2,
+          "generationMs": 141.6,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 6,
+          "matched": true,
+          "firstMs": 291.3,
+          "totalMs": 577.6,
+          "inputTokens": 176,
+          "outputTokens": 13,
+          "loadMs": 1.2,
+          "promptMs": 283.6,
+          "generationMs": 286.5,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 7,
+          "matched": true,
+          "firstMs": 202.9,
+          "totalMs": 509.8,
+          "inputTokens": 143,
+          "outputTokens": 14,
+          "loadMs": 1.7,
+          "promptMs": 195.5,
+          "generationMs": 307.6,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 8,
+          "matched": true,
+          "firstMs": 282.5,
+          "totalMs": 551.4,
+          "inputTokens": 171,
+          "outputTokens": 13,
+          "loadMs": 1.6,
+          "promptMs": 274.2,
+          "generationMs": 269.3,
+          "evidenceMs": 0.3
+        },
+        {
+          "case": 9,
+          "matched": true,
+          "firstMs": 198.1,
+          "totalMs": 565.9,
+          "inputTokens": 146,
+          "outputTokens": 17,
+          "loadMs": 1.7,
+          "promptMs": 190.3,
+          "generationMs": 368.5,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 10,
+          "matched": true,
+          "firstMs": 114.4,
+          "totalMs": 185.4,
+          "inputTokens": 122,
+          "outputTokens": 4,
+          "loadMs": 1.2,
+          "promptMs": 108.2,
+          "generationMs": 71.4,
+          "evidenceMs": 0.1
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "warmupMs": 103.7,
+      "rows": [
+        {
+          "case": 1,
+          "matched": true,
+          "firstMs": 300.1,
+          "totalMs": 555.8,
+          "inputTokens": 173,
+          "outputTokens": 12,
+          "loadMs": 2.8,
+          "promptMs": 291.1,
+          "generationMs": 256.2,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 2,
+          "matched": true,
+          "firstMs": 290.7,
+          "totalMs": 570.1,
+          "inputTokens": 171,
+          "outputTokens": 13,
+          "loadMs": 1.2,
+          "promptMs": 284.9,
+          "generationMs": 279.8,
+          "evidenceMs": 0
+        },
+        {
+          "case": 3,
+          "matched": true,
+          "firstMs": 293,
+          "totalMs": 620,
+          "inputTokens": 176,
+          "outputTokens": 15,
+          "loadMs": 1.7,
+          "promptMs": 286.5,
+          "generationMs": 326.7,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 4,
+          "matched": true,
+          "firstMs": 280.4,
+          "totalMs": 666.6,
+          "inputTokens": 173,
+          "outputTokens": 18,
+          "loadMs": 1.2,
+          "promptMs": 273.8,
+          "generationMs": 386.6,
+          "evidenceMs": 0.4
+        },
+        {
+          "case": 5,
+          "matched": true,
+          "firstMs": 193.9,
+          "totalMs": 331.1,
+          "inputTokens": 148,
+          "outputTokens": 7,
+          "loadMs": 1.3,
+          "promptMs": 187.4,
+          "generationMs": 137.3,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 6,
+          "matched": true,
+          "firstMs": 293.2,
+          "totalMs": 584.1,
+          "inputTokens": 176,
+          "outputTokens": 13,
+          "loadMs": 1.2,
+          "promptMs": 285.6,
+          "generationMs": 291.1,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 7,
+          "matched": true,
+          "firstMs": 198.7,
+          "totalMs": 507.3,
+          "inputTokens": 143,
+          "outputTokens": 14,
+          "loadMs": 1.2,
+          "promptMs": 193.3,
+          "generationMs": 309.1,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 8,
+          "matched": true,
+          "firstMs": 291.4,
+          "totalMs": 572.8,
+          "inputTokens": 171,
+          "outputTokens": 13,
+          "loadMs": 1.2,
+          "promptMs": 285.1,
+          "generationMs": 281.6,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 9,
+          "matched": true,
+          "firstMs": 203.2,
+          "totalMs": 581.9,
+          "inputTokens": 146,
+          "outputTokens": 17,
+          "loadMs": 1.6,
+          "promptMs": 192.9,
+          "generationMs": 382.2,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 10,
+          "matched": true,
+          "firstMs": 112.7,
+          "totalMs": 180.8,
+          "inputTokens": 122,
+          "outputTokens": 4,
+          "loadMs": 1.2,
+          "promptMs": 106.3,
+          "generationMs": 68.2,
+          "evidenceMs": 0
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "warmupMs": 95.6,
+      "rows": [
+        {
+          "case": 1,
+          "matched": true,
+          "firstMs": 287.7,
+          "totalMs": 537.1,
+          "inputTokens": 173,
+          "outputTokens": 12,
+          "loadMs": 2.9,
+          "promptMs": 278.7,
+          "generationMs": 250,
+          "evidenceMs": 0.3
+        },
+        {
+          "case": 2,
+          "matched": true,
+          "firstMs": 294.8,
+          "totalMs": 584.4,
+          "inputTokens": 171,
+          "outputTokens": 13,
+          "loadMs": 1.2,
+          "promptMs": 289.5,
+          "generationMs": 289.8,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 3,
+          "matched": true,
+          "firstMs": 293,
+          "totalMs": 614.9,
+          "inputTokens": 176,
+          "outputTokens": 15,
+          "loadMs": 1.3,
+          "promptMs": 287.2,
+          "generationMs": 321.7,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 4,
+          "matched": true,
+          "firstMs": 288,
+          "totalMs": 682.1,
+          "inputTokens": 173,
+          "outputTokens": 18,
+          "loadMs": 1.6,
+          "promptMs": 280.2,
+          "generationMs": 394.4,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 5,
+          "matched": true,
+          "firstMs": 201.7,
+          "totalMs": 340.8,
+          "inputTokens": 148,
+          "outputTokens": 7,
+          "loadMs": 1.2,
+          "promptMs": 193.2,
+          "generationMs": 138.9,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 6,
+          "matched": true,
+          "firstMs": 289.2,
+          "totalMs": 556.9,
+          "inputTokens": 176,
+          "outputTokens": 13,
+          "loadMs": 1.2,
+          "promptMs": 282.5,
+          "generationMs": 268.1,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 7,
+          "matched": true,
+          "firstMs": 194.4,
+          "totalMs": 496.3,
+          "inputTokens": 143,
+          "outputTokens": 14,
+          "loadMs": 1.6,
+          "promptMs": 187.9,
+          "generationMs": 302.6,
+          "evidenceMs": 0
+        },
+        {
+          "case": 8,
+          "matched": true,
+          "firstMs": 297.1,
+          "totalMs": 586.3,
+          "inputTokens": 171,
+          "outputTokens": 13,
+          "loadMs": 1.9,
+          "promptMs": 289.6,
+          "generationMs": 289.2,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 9,
+          "matched": true,
+          "firstMs": 201.4,
+          "totalMs": 563.6,
+          "inputTokens": 146,
+          "outputTokens": 17,
+          "loadMs": 1.2,
+          "promptMs": 194.8,
+          "generationMs": 362.7,
+          "evidenceMs": 0
+        },
+        {
+          "case": 10,
+          "matched": true,
+          "firstMs": 111.5,
+          "totalMs": 181.7,
+          "inputTokens": 122,
+          "outputTokens": 4,
+          "loadMs": 1.2,
+          "promptMs": 104.3,
+          "generationMs": 70.6,
+          "evidenceMs": 0.2
+        }
+      ]
+    },
+    {
+      "round": 4,
+      "warmupMs": 104.6,
+      "rows": [
+        {
+          "case": 1,
+          "matched": true,
+          "firstMs": 294.1,
+          "totalMs": 549.9,
+          "inputTokens": 173,
+          "outputTokens": 12,
+          "loadMs": 2,
+          "promptMs": 284.5,
+          "generationMs": 255.9,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 2,
+          "matched": true,
+          "firstMs": 290.6,
+          "totalMs": 560.7,
+          "inputTokens": 171,
+          "outputTokens": 13,
+          "loadMs": 1.9,
+          "promptMs": 282.3,
+          "generationMs": 270.1,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 3,
+          "matched": true,
+          "firstMs": 287.5,
+          "totalMs": 619.7,
+          "inputTokens": 176,
+          "outputTokens": 15,
+          "loadMs": 1.2,
+          "promptMs": 281.4,
+          "generationMs": 332.4,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 4,
+          "matched": true,
+          "firstMs": 295.6,
+          "totalMs": 697.1,
+          "inputTokens": 173,
+          "outputTokens": 18,
+          "loadMs": 1.1,
+          "promptMs": 288.9,
+          "generationMs": 402,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 5,
+          "matched": true,
+          "firstMs": 196.4,
+          "totalMs": 330.1,
+          "inputTokens": 148,
+          "outputTokens": 7,
+          "loadMs": 2,
+          "promptMs": 188.3,
+          "generationMs": 133.8,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 6,
+          "matched": true,
+          "firstMs": 282,
+          "totalMs": 556,
+          "inputTokens": 176,
+          "outputTokens": 13,
+          "loadMs": 1.3,
+          "promptMs": 275.7,
+          "generationMs": 274.1,
+          "evidenceMs": 0
+        },
+        {
+          "case": 7,
+          "matched": true,
+          "firstMs": 197.9,
+          "totalMs": 509.7,
+          "inputTokens": 143,
+          "outputTokens": 14,
+          "loadMs": 1.3,
+          "promptMs": 190,
+          "generationMs": 312,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 8,
+          "matched": true,
+          "firstMs": 292,
+          "totalMs": 570.7,
+          "inputTokens": 171,
+          "outputTokens": 13,
+          "loadMs": 1.4,
+          "promptMs": 284.7,
+          "generationMs": 279,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 9,
+          "matched": true,
+          "firstMs": 198,
+          "totalMs": 575.8,
+          "inputTokens": 146,
+          "outputTokens": 17,
+          "loadMs": 1.2,
+          "promptMs": 191.8,
+          "generationMs": 377.7,
+          "evidenceMs": 0
+        },
+        {
+          "case": 10,
+          "matched": true,
+          "firstMs": 115.6,
+          "totalMs": 187.8,
+          "inputTokens": 122,
+          "outputTokens": 4,
+          "loadMs": 1.3,
+          "promptMs": 108.3,
+          "generationMs": 71.7,
+          "evidenceMs": 0.2
+        }
+      ]
+    },
+    {
+      "round": 5,
+      "warmupMs": 115.5,
+      "rows": [
+        {
+          "case": 1,
+          "matched": true,
+          "firstMs": 298.6,
+          "totalMs": 554,
+          "inputTokens": 173,
+          "outputTokens": 12,
+          "loadMs": 2.3,
+          "promptMs": 288,
+          "generationMs": 255.1,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 2,
+          "matched": true,
+          "firstMs": 280.7,
+          "totalMs": 556.7,
+          "inputTokens": 171,
+          "outputTokens": 13,
+          "loadMs": 1.3,
+          "promptMs": 273.2,
+          "generationMs": 275.7,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 3,
+          "matched": true,
+          "firstMs": 283.8,
+          "totalMs": 617.1,
+          "inputTokens": 176,
+          "outputTokens": 15,
+          "loadMs": 1.4,
+          "promptMs": 277.8,
+          "generationMs": 333.6,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 4,
+          "matched": true,
+          "firstMs": 295.1,
+          "totalMs": 695.7,
+          "inputTokens": 173,
+          "outputTokens": 18,
+          "loadMs": 1.8,
+          "promptMs": 287.4,
+          "generationMs": 401,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 5,
+          "matched": true,
+          "firstMs": 198.8,
+          "totalMs": 336.2,
+          "inputTokens": 148,
+          "outputTokens": 7,
+          "loadMs": 1.2,
+          "promptMs": 191.9,
+          "generationMs": 137.8,
+          "evidenceMs": 0.4
+        },
+        {
+          "case": 6,
+          "matched": true,
+          "firstMs": 282.5,
+          "totalMs": 568.3,
+          "inputTokens": 176,
+          "outputTokens": 13,
+          "loadMs": 1.2,
+          "promptMs": 275.8,
+          "generationMs": 286.1,
+          "evidenceMs": 0
+        },
+        {
+          "case": 7,
+          "matched": true,
+          "firstMs": 198.7,
+          "totalMs": 501.3,
+          "inputTokens": 143,
+          "outputTokens": 14,
+          "loadMs": 1.7,
+          "promptMs": 191.5,
+          "generationMs": 302.4,
+          "evidenceMs": 0.1
+        },
+        {
+          "case": 8,
+          "matched": true,
+          "firstMs": 282,
+          "totalMs": 560.3,
+          "inputTokens": 171,
+          "outputTokens": 13,
+          "loadMs": 1.3,
+          "promptMs": 273.7,
+          "generationMs": 278,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 9,
+          "matched": true,
+          "firstMs": 194.6,
+          "totalMs": 571.7,
+          "inputTokens": 146,
+          "outputTokens": 17,
+          "loadMs": 1.2,
+          "promptMs": 188.1,
+          "generationMs": 377.3,
+          "evidenceMs": 0.2
+        },
+        {
+          "case": 10,
+          "matched": true,
+          "firstMs": 117.7,
+          "totalMs": 189,
+          "inputTokens": 122,
+          "outputTokens": 4,
+          "loadMs": 1.2,
+          "promptMs": 109.7,
+          "generationMs": 71.3,
+          "evidenceMs": 0
+        }
+      ]
+    }
+  ]
+}
